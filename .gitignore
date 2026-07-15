@@ -1,0 +1,7 @@
+# Database dumps and credential-bearing client configuration
+*.sql
+*.sql.gz
+*.cnf
+
+# Temporary restore artifacts
+*-import.*
